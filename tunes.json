@@ -1,0 +1,187 @@
+{
+  "tunes": [
+    {
+      "name": "Arkansas Traveler",
+      "difficulty": "beginner",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " reels",
+      "description": "A classic beginner tune, widely recognized"
+    },
+    {
+      "name": "Soldier's Joy",
+      "difficulty": "beginner",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " reel",
+      "description": "One of the most popular old time tunes"
+    },
+    {
+      "name": "Old Joe Clark",
+      "difficulty": "beginner",
+      "key": "A",
+      "tuning": "AEAC#",
+      "type": " breakdown",
+      "description": "Essential repertoire, great for dancing"
+    },
+    {
+      "name": "Cripple Creek",
+      "difficulty": "beginner",
+      "key": "A",
+      "tuning": "AEAC#",
+      "type": " tune",
+      "description": "Simple and catchy, perfect for beginners"
+    },
+    {
+      "name": "Pretty Saro",
+      "difficulty": "beginner",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " ballad",
+      "description": "Beautiful melody, great for expression"
+    },
+    {
+      "name": "Forked Deer",
+      "difficulty": "intermediate",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " breakdown",
+      "description": "A driving tune with complex bowing"
+    },
+    {
+      "name": "Big Scioty",
+      "difficulty": "intermediate",
+      "key": "A",
+      "tuning": "AEAC#",
+      "type": " tune",
+      "description": "Ohio favorite, energetic and fun"
+    },
+    {
+      "name": "June Apple",
+      "difficulty": "intermediate",
+      "key": "A",
+      "tuning": "AEAC#",
+      "type": " tune",
+      "description": "Upbeat Georgia tune"
+    },
+    {
+      "name": "Red Haired Boy",
+      "difficulty": "intermediate",
+      "key": "A",
+      "tuning": "AEAC#",
+      "type": " tune",
+      "description": "Irish influence, double stops work well"
+    },
+    {
+      "name": "Grey Eagle",
+      "difficulty": "intermediate",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " waltz",
+      "description": "Elegant waltz, great for expression"
+    },
+    {
+      "name": "St. Anne's Reel",
+      "difficulty": "intermediate",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " reel",
+      "description": "Fast-paced, popular at jams"
+    },
+    {
+      "name": "Durang's Hornpipe",
+      "difficulty": "intermediate",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " hornpipe",
+      "description": "Traditional, great for bowing practice"
+    },
+    {
+      "name": "Leather Britches",
+      "difficulty": "advanced",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " tune",
+      "description": "Complex bowing patterns"
+    },
+    {
+      "name": "Cooks Springs",
+      "difficulty": "advanced",
+      "key": "A",
+      "tuning": "AEAC#",
+      "type": " tune",
+      "description": "Georgia classic, challenging"
+    },
+    {
+      "name": "Mississippi Sawyer",
+      "difficulty": "advanced",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " tune",
+      "description": "Driving tune with syncopation"
+    },
+    {
+      "name": "Rocky Road to Dublin",
+      "difficulty": "advanced",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " reel",
+      "description": "Irish classic, fast and technical"
+    },
+    {
+      "name": "Cluck Old Hen",
+      "difficulty": "beginner",
+      "key": "A",
+      "tuning": "AEAC#",
+      "type": " tune",
+      "description": "Short and sweet, animal song"
+    },
+    {
+      "name": "Home Sweet Home",
+      "difficulty": "beginner",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " waltz",
+      "description": "Simple minor key waltz"
+    },
+    {
+      "name": "Shooting Creek",
+      "difficulty": "advanced",
+      "key": "A",
+      "tuning": "AEAC#",
+      "type": " tune",
+      "description": "North Carolina classic"
+    },
+    {
+      "name": "Windy City",
+      "difficulty": "advanced",
+      "key": "D",
+      "tuning": "GDAD",
+      "type": " tune",
+      "description": "Technical masterpiece"
+    }
+  ],
+  "techniqueDrills": {
+    "beginner": [
+      "Basic bowing: Practice straight bow strokes, focus on even sound",
+      "Finger placement: Work on clean string crossings",
+      "Scale practice: D major scale, 1 octave"
+    ],
+    "intermediate": [
+      "Bow control: Practice crescendos and decrescendos",
+      "Double stops: Work on playing two strings simultaneously",
+      "Slurs: Practice 2-slurs and 4-slurs patterns"
+    ],
+    "advanced": [
+      "Bowing variations: Try different rhythmic patterns",
+      "Improvisation: Invent variations on familiar tunes",
+      "Tremolo: Practice slow and fast tremolo techniques"
+    ]
+  },
+  "rhythmPatterns": [
+    "The Georgia Shuffle",
+    "The Appalachian Bowing",
+    "The Drive",
+    "The Syncopated Chop"
+  ]
+}

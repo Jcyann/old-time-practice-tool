@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Old Time Fiddle Practice Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🎻</div>
+            <h1>Old Time Fiddle Practice Generator</h1>
+            <p class="tagline">Build your practice, one tune at a time</p>
+        </header>
+
+        <main>
+            <section class="input-section" id="inputSection">
+                <h2>Create Your Practice Plan</h2>
+                
+                <div class="form-group">
+                    <label for="skillLevel">Skill Level</label>
+                    <select id="skillLevel">
+                        <option value="beginner">Beginner - Just starting out</option>
+                        <option value="intermediate">Intermediate - Know the basics</option>
+                        <option value="advanced">Advanced - Experienced player</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="practiceTime">Practice Time</label>
+                    <select id="practiceTime">
+                        <option value="15">15 minutes</option>
+                        <option value="30" selected>30 minutes</option>
+                        <option value="45">45 minutes</option>
+                        <option value="60">60+ minutes</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Focus Areas</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" value="technique" checked>
+                            <span>Technique Drills</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" value="repertoire" checked>
+                            <span>Repertoire Building</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" value="rhythm">
+                            <span>Rhythm Training</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" value="improvisation">
+                            <span>Improvisation</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="tuning">Preferred Tuning</label>
+                    <select id="tuning">
+                        <option value="GDAD" selected>Standard (G D A D)</option>
+                        <option value="AEAC#">Cross A (A E A C#)</option>
+                        <option value="GDGB">Double Stop (G D G B)</option>
+                    </select>
+                </div>
+
+                <button class="btn-generate" id="generateBtn">Generate Practice Plan</button>
+            </section>
+
+            <section class="result-section hidden" id="resultSection">
+                <div class="plan-header">
+                    <h2>Your Practice Plan</h2>
+                    <button class="btn-secondary" id="printBtn">🖨️ Print</button>
+                </div>
+                
+                <div class="plan-meta">
+                    <span id="displaySkill"></span>
+                    <span id="displayTime"></span>
+                    <span id="displayTuning"></span>
+                </div>
+
+                <div class="plan-timeline" id="planTimeline">
+                    <!-- Generated plan goes here -->
+                </div>
+
+                <div class="tune-suggestions">
+                    <h3>🎵 Suggested Tunes to Learn</h3>
+                    <div id="tuneList"></div>
+                </div>
+
+                <div class="premium-upsell" id="premiumUpsell">
+                    <div class="upsell-content">
+                        <h3>🔓 Unlock Unlimited Plans</h3>
+                        <p>Get unlimited practice plans, save your favorites, and track your progress over time.</p>
+                        <div class="pricing">
+                            <div class="price">
+                                <span class="amount">$5</span>
+                                <span class="period">/month</span>
+                            </div>
+                            <button class="btn-premium">Start Free Trial</button>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-secondary" id="newPlanBtn">Create New Plan</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Part of <strong>TuneVault</strong> — Your Old Time Music Resource</p>
+            <p class="copyright">© 2026 Old Time Practice Generator</p>
+        </footer>
+    </div>
+
+    <script src="tunes.json"></script>
+    <script src="app.js"></script>
+</body>
+</html>
